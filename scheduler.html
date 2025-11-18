@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Priority Scheduling</title>
+    <style>
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #ffffcc; /* Light yellow */
+    margin: 0;
+    padding: 20px;
+}
+h2, h3 {
+    color: #cc0000; /* Red */
+}
+table {
+    width: 60%;
+    margin: auto;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #fff3cd; /* Light yellow */
+}
+th {
+    background-color: #cc0000; /* Red */
+    color: white;
+}
+td {
+    border: 1px solid #cc0000; /* Red */
+    padding: 10px;
+    text-align: center;
+}
+button {
+    background-color: #cc0000; /* Red */
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    font-size: 16px;
+}
+button:hover {
+    background-color: #990000; /* Darker Red */
+}
+</style>
+</head>
+<body>
+
+    <h2>Priority Preemptive Scheduling</h2>
+
+    <label>PID: <input type="number" id="pid"></label
+    <label>Arrival Time: <input type="number" id="arrival"></label>
+    <label>Burst Time: <input type="number" id="burst"></label>
+    <label>Priority: <input type="number" id="priority"></label>
+    <button onclick="addProcess()">Add Process</button>
+    <button onclick="scheduleProcesses()">Schedule Processes</button>
+
+    <table id="processTable">
+        <tr>
+            <th>PID</th>
+            <th>Arrival Time</th>
+            <th>Burst Time</th>
+            <th>Priority</th>
+        </tr>
+    </table>
+
+    <h3>Scheduled Processes</h3>
+    <table id="scheduledTable">
+        <tr>
+            <th>PID</th>
+            <th>Start Time</th>
+            <th>End Time</th>
+        </tr>
+    </table>
+
+    <h3>Final Result</h3>
+    <table id="resultTable">
+        <tr>
+            <th>PID</th>
+            <th>Waiting Time</th>
+            <th>Turnaround Time</th>
+        </tr>
+    </table>
+<h3>Gantt Chart</h3>
+<div id="ganttChart" style="display: flex; justify-content: center; margin-top: 20px;"></div>
+
+<h3>Statistics</h3>
+<p><strong>Average Waiting Time:</strong> <span id="avgWT">-</span></p>
+<p><strong>Average Turnaround Time:</strong> <span id="avgTAT">-</span></p>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
